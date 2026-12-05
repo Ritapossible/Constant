@@ -126,7 +126,7 @@ Soroban mandate (D-011). Money rails for Base, Arc and Stellar are designed in `
 | Pilot homes and marketing | Pilot homes where the founder can visit them; "withdraw any time" marketed only after the partner's letter | D-050 |
 | Developer platform | Public API, webhooks and SDKs on the same rails, after the app is stable | D-055, ROADMAP Phase 6 |
 | Family product | CarePurse: "Send care, not cash" (light, airtime, data, cable), on Constant's engine; Stellar upgrade first; open decisions listed | D-097, `docs/CAREPURSE.md` |
-| Parent studio | R3taLabs makes Constant and CarePurse; customers see the product names, credited "by R3taLabs" | D-098 |
+| Parent studio | R3taLabs makes ConstantUnits and CarePurse; customers see the product names, credited "by R3taLabs" | D-098 |
 | Delivery | User picks WhatsApp, Telegram, SMS or email; fallback ends in SMS; same stored token every time | D-054, `docs/DELIVERY.md` |
 | Money rails | Naira via Paystack; dollars on Base (OTP embedded wallet, spend permission per line, Paycrest off-ramp); Arc treasury; Stellar later; no Agent Stack | D-051 to D-053, `docs/RAILS.md` |
 | Forecasting | Plain statistics, bounded, tested; no LLM | D-034 |

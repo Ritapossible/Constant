@@ -16,11 +16,11 @@ Before using a market size in any pitch, verify and cite it (for example the num
 
 Other lines to test: *"Your family's bills, handled from anywhere."* · *"They ask. You approve. It's paid."*
 
-## How it sits with Constant
+## How it sits with ConstantUnits
 
 **R3taLabs** is the studio behind both (D-098), credited as "by R3taLabs", the way Blockfuse Labs builds 10kobo.
 
-- **Constant:** "Set it once. Never run out." For yourself.
+- **ConstantUnits:** "Set it once. Never run out." For yourself.
 - **CarePurse:** "Send care, not cash." For the people you look after.
 
 One engine: the same ledger, pots, `packages/rules`, VTpass vending, Paystack, delivery channels, forecasts and reconciliation. CarePurse is the face and voice of Constant's family lines, plus the recipient's chat experience Constant doesn't have yet. It keeps the hackathon name because the award is part of the story.
