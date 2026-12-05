@@ -71,6 +71,14 @@ Nightly and on demand; a mismatch turns off all buying; ops clearing is logged.
 VTpass sandbox, then live, for one data line, one airtime line and one meter. Paystack virtual accounts.
 **Exit:** a week of clean reconciliation.
 
+### Stellar upgrade (CarePurse standard) 🔜
+Bring Constant's Stellar rail (`contracts/mandate`, `packages/chains`, the worker's Stellar jobs) up to the standard the CarePurse prototype reached (D-097): audit first, then fix in order of risk. The audit and the list of fixes are recorded here before any code changes.
+
+**Exit:** the audit's critical and high items fixed, each with a test, and a fresh testnet proof run (`docs/proof`).
+
+### CarePurse by Constant: family lines (Version 2) ⬜
+The family product (D-097, `docs/CAREPURSE.md`), in this order: family and recipient lines on Constant's engine; WhatsApp for the parent; approval requests and the family pot; funding in pounds and dollars through a licensed partner (B15); closed beta with 30 to 50 diaspora families (B16); mainnet, then the x402 partner API. Not started until its open decisions are made (D-097) and the Stellar upgrade is done.
+
 ### Later (ROADMAP Phases 3–5)
 Remote and family lines, iPhone, TV renewals, grid-aware forecast, Constant Eye hardware, AI and other subscriptions on merchant-locked cards, DisCo and network partnerships, new countries. Not started until the gates in ROADMAP are met.
 
@@ -94,6 +102,8 @@ Soroban mandate (D-011). Money rails for Base, Arc and Stellar are designed in `
 | B12 | **Crypto legal opinion**: stablecoin deposits and off-ramp for Nigerian users (ISA 2025, SEC Nigeria digital-asset rules); Paycrest's licence and KYC split in writing. | Required before any dollar goes live. | Written opinion. |
 | B13 | **CIU balance-code guide**: record the balance code and screen for each keypad brand seen in the pilot homes. | Tells households what to photograph (D-047). | A verified table. |
 | B14 | **Delivery set-up**: Telegram bot name and handle ("Constant"), WhatsApp templates (`token_ready`, `renewed`, `running_low`, `wallet_short`), email domain with SPF/DKIM/DMARC and a transactional email provider. | Every channel works on day one. | Bot live, templates approved, domain verified. |
+| B15 | **Licensed partner for diaspora funds** (CarePurse, D-097): who holds pounds and dollars sent for a family's bills; remittance rules where the sender lives and CBN rules at home; fraud limits for card-funded airtime and data. | Diaspora funding is regulated; without this, no CarePurse launch. | A shortlist, then signed terms or a clear no. |
+| B16 | **CarePurse diaspora beta**: 30 to 50 families recruited through diaspora WhatsApp groups, churches and alumni associations (D-021). | Proves families fund and keep using it. | Families, top-ups per month, retention after 8 weeks. |
 | B10 | **DisCo gate runs**: sandbox lookups and test vends for EKEDC, EEDC and AEDC. | Wave-1 coverage. | A filled gate checklist per DisCo. |
 
 ## Decisions in force
@@ -115,6 +125,7 @@ Soroban mandate (D-011). Money rails for Base, Arc and Stellar are designed in `
 | Light reality | Read the indoor keypad; forecast per grid hour with one-tap supply; confidence levels; spare timing | D-047 to D-049 |
 | Pilot homes and marketing | Pilot homes where the founder can visit them; "withdraw any time" marketed only after the partner's letter | D-050 |
 | Developer platform | Public API, webhooks and SDKs on the same rails, after the app is stable | D-055, ROADMAP Phase 6 |
+| Family product | CarePurse by Constant: "Send light, not cash", on Constant's engine; Stellar upgrade first; open decisions listed | D-097, `docs/CAREPURSE.md` |
 | Delivery | User picks WhatsApp, Telegram, SMS or email; fallback ends in SMS; same stored token every time | D-054, `docs/DELIVERY.md` |
 | Money rails | Naira via Paystack; dollars on Base (OTP embedded wallet, spend permission per line, Paycrest off-ramp); Arc treasury; Stellar later; no Agent Stack | D-051 to D-053, `docs/RAILS.md` |
 | Forecasting | Plain statistics, bounded, tested; no LLM | D-034 |
