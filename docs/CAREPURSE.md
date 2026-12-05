@@ -74,7 +74,7 @@ One engine: the same ledger, pots, `packages/rules`, VTpass vending, Paystack, d
 Studied: **Seevcash** (seevcash.com), a Ghana and US app for getting paid from abroad, with USD, GBP and EUR receiving accounts and USDC deposits on Stellar, backed by the Stellar Community Fund; and **Sendzz** (sendzz.io), which sends dollars by email to Nigeria, Kenya and Ghana, mainly on Base, with Stellar wallets as an opt-in. Neither pays bills: they move money and the family still has to turn it into light. That gap is our pitch: "They move money; we finish the job."
 
 ### Worth copying
-1. **A claim link for the recipient.** Sendzz sends "You've got $200 from Chidi. Tap to claim": one tap, no app, no code to type. For the parent this becomes a WhatsApp (or SMS) link that opens her line, replacing the prototype's invite code. The link only proves who she is; it never changes the payee, which is fixed when the guardian creates the line (non-negotiable 5).
+1. **One tap for the parent to join.** Sendzz sends "You've got $200 from Chidi. Tap to claim": one tap, nothing to type. The prototype already invites Mama by link, but she then types her phone number and a 6-digit code, because a forwarded link alone must not let a stranger in. On WhatsApp that step can go: the invite is sent to the number the guardian entered, and WhatsApp itself proves the reply comes from that number, so Mama taps once to say "Yes, this is me" and she is in. The phone-and-code check stays only for the web link. Joining only proves who she is; it never changes the payee, which is fixed when the guardian creates the line (non-negotiable 5).
 2. **Both amounts before confirming.** Sendzz shows "$200.00 → ₦266,256" before sending. The sender sees their own currency next to naira, with the rate, on every top-up and approval. Fits non-negotiable 10 and the subscription exception (D-039).
 3. **Light checks first, full checks later.** Sendzz lets people sign up and send with no ID; cashing out is capped at $100 until a two-minute identity check. For CarePurse: a new sender can fund and pay small bills straight away, under low limits per day and per recipient number; an identity check raises them. Extends Constant's holds and identity tiers and the fraud limits in decision 5 above.
 4. **Receiving accounts in pounds and dollars through a partner bank.** Seevcash's answer to funding: a licensed partner issues GBP and USD account details in the sender's name, and USDC on Stellar settles underneath. This is the leading option for B15 and decision 1.
@@ -89,7 +89,7 @@ Studied: **Seevcash** (seevcash.com), a Ghana and US app for getting paid from a
 
 ## Build order
 
-1. Bring CarePurse's family and recipient flows onto Constant's engine (lines for another person, the recipient's channel), with the recipient's claim link.
+1. Bring CarePurse's family and recipient flows onto Constant's engine (lines for another person, the recipient's channel), with one-tap joining on WhatsApp.
 2. WhatsApp for the parent.
 3. Approval requests and the family pot, showing both currencies before every confirm.
 4. Funding in pounds and dollars through a licensed partner (receiving accounts in the sender's name), with light checks first and limits raised by an identity check.
