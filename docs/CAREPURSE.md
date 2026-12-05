@@ -1,10 +1,14 @@
-# CarePurse by Constant: the family product (Version 2)
+# CarePurse: the family product (Version 2), by R3taLabs
 
-> Status: direction agreed (D-097), not built. CarePurse won first place at the EmpowerHer hackathon (Stellar, x402) as a separate prototype: [github.com/Ritapossible/CarePurse](https://github.com/Ritapossible/CarePurse). Version 2 is that idea rebuilt on Constant's engine, as Constant's "family and remote lines" (PRODUCT.md, ROADMAP Phase 3).
+> Status: direction agreed (D-097, D-098), not built. CarePurse won first place at the EmpowerHer hackathon (Stellar, x402) as a separate prototype: [github.com/Ritapossible/CarePurse](https://github.com/Ritapossible/CarePurse). Version 2 is that idea rebuilt on Constant's engine, as Constant's "family and remote lines" (PRODUCT.md, ROADMAP Phase 3). Constant and CarePurse are sister products by **R3taLabs** (D-098).
 
 ## The pitch
 
-**Send light, not cash.**
+**Send care, not cash.**
+
+Sub-line: *Light, data, airtime and TV for the people you love, paid from anywhere.*
+
+The tagline names no single bill, so it stays true as bills are added (airtime and data today, cable next). "Send light, not cash" stays as a campaign line for electricity adverts, where light is the most emotional bill.
 
 *"Nigerians abroad send money home every month to keep the basics running: light, data, TV. The money often doesn't become the light. CarePurse lets you fund your family's bills from anywhere. Mama asks on WhatsApp in her own words, we pay the bill within the limits you set, and you see every receipt."*
 
@@ -12,10 +16,12 @@ Before using a market size in any pitch, verify and cite it (for example the num
 
 Other lines to test: *"Your family's bills, handled from anywhere."* · *"They ask. You approve. It's paid."*
 
-## How it sits under Constant
+## How it sits with Constant
+
+**R3taLabs** is the studio behind both (D-098), credited as "by R3taLabs", the way Blockfuse Labs builds 10kobo.
 
 - **Constant:** "Set it once. Never run out." For yourself.
-- **CarePurse by Constant:** "Keep Mama's lights on from anywhere." For the people you look after.
+- **CarePurse:** "Send care, not cash." For the people you look after.
 
 One engine: the same ledger, pots, `packages/rules`, VTpass vending, Paystack, delivery channels, forecasts and reconciliation. CarePurse is the face and voice of Constant's family lines, plus the recipient's chat experience Constant doesn't have yet. It keeps the hackathon name because the award is part of the story.
 
@@ -46,7 +52,7 @@ One engine: the same ledger, pots, `packages/rules`, VTpass vending, Paystack, d
 
 ### Bills, in order
 1. Electricity, data, airtime (built in the prototype; built in Constant).
-2. Cable TV (built in Constant).
+2. Cable TV: DStv, GOtv and StarTimes, asked for in the chat ("renew my DStv") and renewed before expiry. Renewal is built in Constant; the parent's chat for it comes with Version 2, and the prototype adds it later too (CarePurse PLAN.md). The decoder (smartcard or IUC number) is fixed when the guardian adds the line, like the meter.
 3. Later, with partners: medicine refills, school fees, cooking gas.
 
 ## Business model

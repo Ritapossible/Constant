@@ -73,7 +73,7 @@ What developers get, in the order it ships:
 6. **Delivery API.** Send a token or receipt over WhatsApp, Telegram, SMS or email with automatic fallback (`packages/rules/src/delivery.ts`).
 7. **Embeddable widgets and SDKs.** A drop-in "Keep this paid" button and a covered-until card for web and mobile; TypeScript first, then Kotlin and Swift.
 
-Who it's for: banks and fintech apps, landlord and estate apps, employers paying staff data or power, diaspora remittance apps ("send light, not cash"), and onchain wallets.
+Who it's for: banks and fintech apps, landlord and estate apps, employers paying staff data or power, diaspora remittance apps ("send care, not cash"), and onchain wallets.
 
 How it's built:
 - A versioned public API (`/v1`) beside the app API. Idempotency keys are required on every write, as in our own invariants.

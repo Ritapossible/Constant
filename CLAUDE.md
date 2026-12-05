@@ -13,9 +13,9 @@ Read this first. It is the short version of everything an engineer or coding age
 - **Money rails:** naira by bank transfer; dollars as USDC/USDT on Base in the user's own smart account, charged per line through a capped spend permission, off-ramped via Paycrest; Arc treasury; Stellar later. No Agent Stack (D-051 to D-053, `docs/RAILS.md`).
 - **Delivery:** tokens and messages on each person's chosen channel: WhatsApp, Telegram, SMS or email, with fallback ending in SMS and the same stored token every time (D-054, `docs/DELIVERY.md`).
 - **Running-low reminders:** probability of running out in 48h, and wallet runway (D-042, D-043; `packages/rules/src/forecast.ts`).
-- **Later:** family and remote lines (as **CarePurse by Constant**, "Send light, not cash": D-097, `docs/CAREPURSE.md`), Constant Eye hardware, DisCo and network partnerships. Next engineering work: the Stellar upgrade (PLAN.md).
+- **Later:** family and remote lines (as **CarePurse**, Constant's sister product by R3taLabs, "Send care, not cash": D-097, D-098, `docs/CAREPURSE.md`), Constant Eye hardware, DisCo and network partnerships. Next engineering work: the Stellar upgrade (PLAN.md).
 
-Company and sender name: **Constant**. First market: Nigeria, naira. Data nationwide; electricity DisCo by DisCo (D-038). Built so Ghana, Kenya and South Africa are new adapters and copy (`docs/EXPANSION.md`).
+Product and sender name: **Constant**. Parent studio: **R3taLabs** (D-098), which also makes CarePurse; customers see the product names, with "by R3taLabs" as the credit. First market: Nigeria, naira. Data nationwide; electricity DisCo by DisCo (D-038). Built so Ghana, Kenya and South Africa are new adapters and copy (`docs/EXPANSION.md`).
 
 ## Non-negotiables
 

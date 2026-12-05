@@ -526,8 +526,16 @@ When the VTpass balance drops below `FLOAT_LOW_NGN`, charged USDC on the spender
 - **Rule:** `subscriptionReminder` (`packages/rules`), property-tested (INV-119).
 
 ### D-097 CarePurse becomes Constant's family product (Version 2) — *founder's request, 2026-12-05*
+> Naming and tagline updated by D-098: R3taLabs is the parent; the pitch is now "Send care, not cash".
 - **Why:** CarePurse, built separately for the EmpowerHer hackathon (Stellar, x402), won first place. It is exactly Constant's "family and remote lines" (PRODUCT.md, ROADMAP Phase 3) with a recipient experience Constant doesn't have: the parent asks in chat, in English or Pidgin, and the bill is paid within the child's limits. Two separate products would duplicate the ledger, vending, delivery and reconciliation.
 - **What:** CarePurse is rebuilt on Constant's engine as **CarePurse by Constant**: one ledger, pots, `packages/rules`, VTpass, Paystack, delivery and forecasts. Pitch: "Send light, not cash." First users: diaspora children paying for parents' bills (D-021), then city children supporting parents in another state. The brief, the business model and the build order are in `docs/CAREPURSE.md`.
 - **First engineering step:** upgrade Constant's Stellar rail to the standard the CarePurse prototype reached (PLAN.md, "Stellar upgrade").
 - **Open, to decide before building:** licensing for diaspora funds; one Stellar contract model (CarePurse's purse vs the mandate; the mandate leans safer legally); how the parent's free text is handled under non-negotiable 4 (no LLM on the money path); chain words on screen under non-negotiable 10; fraud controls for card-funded airtime and data. Each becomes its own decision.
+
+### D-098 R3taLabs is the parent; Constant and CarePurse are sister products — *founder's request, 2026-12-05*
+- **Why:** "Constant" as a company name clashes with Constant Capital (a Lagos merchant bank) and Constant Ventures. A studio name avoids that and leaves room for more products, the way Blockfuse Labs makes 10kobo. R3taLabs is the founder's own brand; no company of that name was found.
+- **What:** R3taLabs is the parent studio. **Constant** ("Set it once. Never run out.") and **CarePurse** ("Send care, not cash.") are sister products on one engine. Customers see the product names; R3taLabs appears as "by R3taLabs" in footers, the about page, receipts' small print and pitches. SMS sender IDs stay the product names.
+- **Tagline:** "Send care, not cash" replaces "Send light, not cash", because CarePurse covers airtime, data and cable as well as light. "Send light, not cash" stays as an electricity campaign line.
+- **Cable for CarePurse:** DStv, GOtv and StarTimes are added to CarePurse's bills, asked for in the chat and renewed before expiry, using Constant's cable renewal (D-057 to D-059).
+- **Watch:** always spell it **R3taLabs**; people will hear "Reta Labs", which a peptide seller uses, so also hold a plain-spelling domain that redirects. A licensed partner or regulator needs a registered company: the CAC name can be more formal (for example "R3ta Labs Ltd"), with R3taLabs as the brand.
 
