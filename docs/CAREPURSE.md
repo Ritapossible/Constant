@@ -69,7 +69,7 @@ One engine: the same ledger, pots, `packages/rules`, VTpass vending, Paystack, d
 4. **Words on screen (non-negotiable 10).** The prototype dashboard showed USDC and Stellar receipts. Version 2 shows the sender's currency and naira; chain words only on a dollars screen (D-053).
 5. **Fraud.** Card-funded airtime and data are a known way to cash out stolen cards: velocity limits, holds on new cards, limits per recipient number. Extend Constant's holds and identity tiers to senders abroad.
 
-## Lessons from other apps on Stellar (December 2026)
+## Lessons from other apps (December 2026)
 
 Studied: **Seevcash** (seevcash.com), a Ghana and US app for getting paid from abroad, with USD, GBP and EUR receiving accounts and USDC deposits on Stellar, backed by the Stellar Community Fund; and **Sendzz** (sendzz.io), which sends dollars by email to Nigeria, Kenya and Ghana, mainly on Base, with Stellar wallets as an opt-in. Neither pays bills: they move money and the family still has to turn it into light. That gap is our pitch: "They move money; we finish the job."
 
@@ -86,6 +86,26 @@ Studied: **Seevcash** (seevcash.com), a Ghana and US app for getting paid from a
 - **Contradictory custody claims.** Seevcash says "non-custodial" and "offline vault" on the same page; Sendzz says "your money answers to you" but admits its Stellar wallets aren't non-custodial. We state plainly who holds the keys and the money.
 - **Deposits that depend on a memo.** Seevcash asks for a Memo ID on every USDC deposit; forget it and the money can go missing. We give each sender or family its own address (the prototype already used one wallet per family) and never rely on a memo to credit an account.
 - **Contradictory fee claims.** Sendzz shows "$0 fees" on its homepage but charges to cash out. We show one real fee before every payment, and the website says the same thing as the app.
+
+### 10kobo (10kobo.xyz, studied December 2026)
+
+A Nigerian build by Blockfuse Labs, on NEAR: naira and stablecoins both ways. Pay Nigerian bank accounts from USDC, receive naira as USDC, invoices and checkout, airtime and data for yourself or someone else, scheduled payments, "pay by chat" with approval ("Send ₦5,000 to Mum. Ready for your approval"), and an x402 endpoint that lets AI agents pay Nigerian bank accounts. Mainnet pilot since November 2026. Stellar is only a destination for sending USDC ("Stellar deposits are not yet supported").
+
+**The closest competitor so far.** It overlaps with CarePurse on chat with approval, top-ups for someone else and agents paying over x402. What it doesn't do: electricity tokens, cable, limits a guardian sets for a parent, forecasts before things run out, or a parent's own channel. Our edge stays "keep Mama's lights on", not "move money".
+
+Worth copying:
+1. **A public proof page.** Every pilot payment on mainnet listed with its route, time taken, amounts, masked account and a link to the blockchain record ("Don't take our word. Follow the receipt."). For CarePurse and Constant: a proof page for testnet now and the mainnet pilot later, with meter and phone numbers masked (non-negotiable 9). It wins judges, partners and the Stellar Community Fund.
+2. **An honest status line in the footer:** "Mainnet pilot · Limits apply · Not independently audited." Ours says the same kind of thing, and changes only when it becomes true.
+3. **The name before the money.** Every quote shows the account holder's name before anything is paid, so a wrong or swapped account is caught. We already look up the meter or decoder owner when a line is created; keep showing that name on the approval screen and on every receipt.
+4. **Limits checked under a lock.** "Two payments at once cannot both use the last of a limit." Our caps must hold the same way: one transaction or lock per line and pot when the limit is checked and the order is created. Check this in the Stellar upgrade audit and in `packages/rules` and `packages/db` tests.
+5. **Limits in code, with published numbers for agents:** at most ₦50,000 a payment and ₦100,000 a day without an API key; higher limits only with a key. When we open the x402 partner API, publish the same kind of tiers.
+6. **One-time deposit address and refund on failure.** The agent pays to a one-time address, and if delivery fails the money goes back to the agent. No memos (see above).
+7. **Three ways in for developers:** x402 with no key, plain HTTP with a key, and an MCP server for Claude and other AI assistants. Our partner API should offer the same, for bills.
+
+What this changes for us:
+- **The x402 partner API should sell bills, not bank payouts.** 10kobo already sells "an agent pays a Nigerian bank account". We sell what they don't: meter tokens, cable renewals, data and airtime, with the token delivered and a receipt.
+- **10kobo could be a rail, not only a rival.** Its USDC-to-naira bank payout is an off-ramp option alongside Paycrest (RAILS.md), to evaluate when we choose partners (B15).
+- **Wording:** "Send crypto across 16 networks" suits their crypto audience. It is not for a parent or a diaspora sender (non-negotiable 10).
 
 ## Build order
 
