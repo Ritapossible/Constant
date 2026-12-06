@@ -539,3 +539,10 @@ When the VTpass balance drops below `FLOAT_LOW_NGN`, charged USDC on the spender
 - **Cable for CarePurse:** DStv, GOtv and StarTimes are added to CarePurse's bills, asked for in the chat and renewed before expiry, using Constant's cable renewal (D-057 to D-059).
 - **Watch:** always spell it **R3taLabs**; people will hear "Reta Labs", which a peptide seller uses, so also hold a plain-spelling domain that redirects. A licensed partner or regulator needs a registered company: the CAC name can be more formal (for example "R3ta Labs Ltd"), with R3taLabs as the brand.
 
+## D-099: CarePurse Version 2 is built in its own repo; its agent is Zara AI (6 December 2026)
+
+- **What:** CarePurse Version 2 is built in [Ritapossible/CarePurse-V2](https://github.com/Ritapossible/CarePurse-V2), a copy of the hackathon prototype, with its own deployments and keys. The judged prototype stays frozen at Ritapossible/CarePurse. This replaces D-097's "rebuilt on Constant's engine": ConstantUnits stays a sister product (D-098), and its engine (cable renewals, forecasts, delivery channels, Paystack) is a source of ideas and code to borrow, not CarePurse's base.
+- **Wider users:** "Send care, not cash" is for anyone paying bills for people they look after (parents, siblings at university, grandparents, house help), not only a daughter abroad and her mother.
+- **Agent name:** Zara AI replaces Mhasibu AI. Kora was dropped: Kora (formerly Korapay) is a Lagos payments company with its own AI payment assistant.
+- **Still open:** D-097's questions (licensing, one contract model, free text and the no-LLM rule, words on screen, fraud) now apply to CarePurse-V2's plan. The Stellar upgrade for ConstantUnits stands on its own.
+

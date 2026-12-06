@@ -1,5 +1,7 @@
 # CarePurse: the family product (Version 2), by R3taLabs
 
+> **Update (D-099, 6 December 2026):** Version 2 is built in its own repo, [Ritapossible/CarePurse-V2](https://github.com/Ritapossible/CarePurse-V2), not on Constant's engine; the pitch covers anyone paying bills for people they look after; the agent is **Zara AI**. The brief below is kept for its reasoning and lessons.
+>
 > Status: direction agreed (D-097, D-098), not built. CarePurse won first place at the EmpowerHer hackathon (Stellar, x402) as a separate prototype: [github.com/Ritapossible/CarePurse](https://github.com/Ritapossible/CarePurse). Version 2 is that idea rebuilt on Constant's engine, as Constant's "family and remote lines" (PRODUCT.md, ROADMAP Phase 3). Constant and CarePurse are sister products by **R3taLabs** (D-098).
 
 ## The pitch
